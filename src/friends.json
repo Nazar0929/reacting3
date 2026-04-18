@@ -1,0 +1,32 @@
+[
+  {
+    "avatar": "https://source.roboflow.com/w1BH14WvAEQEIrZoGnVYBbTfASi2/Bo2oRTrXpmmcy8Q9LuKh/original.jpg",
+    "name": "Mango",
+    "isOnline": true,
+    "id": 1812
+  },
+  {
+    "avatar": "https://people.com/thmb/CmROfB5Fw4H3oJmGwr7qJTGDCGg=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(509x0:511x2)/people-headshot-lindsay-kimble-9855440283c440159d1684a4befaa97d.jpg",
+    "name": "Kiwi",
+    "isOnline": false,
+    "id": 1137
+  },
+  {
+    "avatar": "https://static1.squarespace.com/static/656f4e4dababbd7c042c4946/657236350931ee4538eea52c/65baf15103d8ad2826032a8a/1743469050421/how-to-stop-being-a-people-pleaser-1_1.jpg?format=1500w",
+    "name": "Ajax",
+    "isOnline": true,
+    "id": 1213
+  },
+  {
+    "avatar": "https://www.covenanthouse.org/sites/default/files/styles/805x740/public/2023-08/bipoc-youth.jpg.webp?itok=0gtkoEHM",
+    "name": "Jay",
+    "isOnline": true,
+    "id": 1714
+  },
+  {
+    "avatar": "https://iscale.iheart.com/catalog/artist/30650570",
+    "name": "Poly",
+    "isOnline": false,
+    "id": 1284
+  }
+]
